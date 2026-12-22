@@ -1,1 +1,13 @@
-# Meruva
+CONCLUSION
+
+This project analysed the bookings of a 120-room city hotel for the year 2025 using Python. The dataset was created with numpy and pandas and contains 12,500 bookings with details such as room type, booking channel, guest type, home city, nights stayed, rate per night, days booked in advance, cancellation and review score. The bookings were also turned into a daily table of rooms sold, so that standard hotel measures could be calculated: occupancy, ADR (average daily rate) and RevPAR (revenue per available room). Matplotlib and seaborn were then used to draw 15 charts, including donut, bar, line, area, box, violin, bubble and lollipop charts, heatmaps and a revenue waterfall. The aim was to understand how the hotel earns its revenue and where revenue is lost.
+
+Overall, the hotel sold 22,788 room nights at an average occupancy of 52.0%. The ADR is Rs 4,791 and the RevPAR is Rs 2,493, and the net room revenue is Rs 10.11 crore. The business is strongly seasonal. Occupancy is 69% to 81% from October to December, against 37% to 51% in the other months, and rates are about 25% to 30% higher in the peak season for every room type. December is the best month (RevPAR Rs 4,646) and July is the weakest (Rs 1,455), so the best month earns about 3.2 times the weakest. Weekends are also busier than weekdays, and the busiest day type is a December Saturday, with an average occupancy of 92%.
+
+Room types and guests differ clearly. Suites have the highest rate (Rs 8,328 a night) and the best guest reviews (4.54 out of 5), while Standard rooms have the lowest rate (Rs 3,465) and the lowest reviews (3.99). Leisure guests take about 40% of room nights and Family guests about 30%. Delhi sends the most guests, followed by Mumbai and Bengaluru, and a 2-night stay is the most common.
+
+The most important finding is the effect of booking channels and cancellations. Direct bookings give 40.4% of net revenue and OTA bookings 33.2%. OTA bookings also have the highest cancellation rate (35.7%, against 11.2% for Direct and 9.4% for Corporate bookings), and they pay an 18% commission, so one room night sold through an OTA brings only about Rs 3,950 after commission, compared with about Rs 4,970 from a direct booking. The cancellation rate also rises with the number of days booked in advance, from about 17% for bookings made 0 to 3 days ahead to about 38% for bookings made more than 60 days ahead. The waterfall chart shows the effect on revenue: of Rs 14.33 crore booked, Rs 3.34 crore is lost to cancellations and Rs 0.88 crore to commissions, so about 29% of the booked value does not become revenue.
+
+Based on these findings, the hotel should take the following steps:
+1. Increase direct bookings through its own website and offers, because they earn more per room night and are cancelled least.
+2. Reduce dependence on OTAs and ask for deposits or non-refundable rates on OTA bookings made far in
